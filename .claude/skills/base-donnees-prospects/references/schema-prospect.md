@@ -45,17 +45,10 @@ Une fiche = un objet JSON. Les champs **obligatoires** sont marqués ⬤ ; le sc
     "demarche_telephonique": null
   },
 
-  "courriel_propose": {                               // recommandé
-    "profil": "A",
-    "objet": "…",
-    "corps": "Madame la Directrice générale,\n\n…",
-    "constats_cites": ["…"],
-    "appel_a_action": "Mini-diagnostic 1 page",
-    "statut": "EN ATTENTE D'APPROBATION"
-  },
+  "angle_approche": "Cohérence de marque (profil A)",  // recommandé : angle issu du profil dominant
 
   "sources": ["https://…", "https://…"],              // sources globales de la fiche
-  "statut": "À approuver",                            // ⬤ À approuver | Approuvé | Envoyé | Écarté
+  "statut": "À approuver",                            // ⬤ À approuver | Approuvé | Contacté | Écarté
   "notes": "Éléments À VÉRIFIER, historique d'appels, etc."
 }
 ```
@@ -66,7 +59,7 @@ Une fiche = un objet JSON. Les champs **obligatoires** sont marqués ⬤ ; le sc
 
 ## Valeurs contrôlées
 - `profil` ∈ { `A`, `B`, `C` }.
-- `statut` ∈ { `À approuver`, `Approuvé`, `Envoyé`, `Écarté` } — **`À approuver`**
+- `statut` ∈ { `À approuver`, `Approuvé`, `Contacté`, `Écarté` } — **`À approuver`**
   par défaut ; ne change que sur instruction humaine.
 - `contact.statut_courriel` ∈ { `confirmé`, `déduit-à-vérifier`, `générique`,
   `à obtenir` }.

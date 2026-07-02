@@ -59,10 +59,9 @@ python .claude/skills/base-donnees-prospects/scripts/prospect_db.py export-csv d
 Options utiles : `--db <chemin>` pour cibler un autre fichier de base ;
 `--json` sur `get`/`list` pour la sortie machine.
 
-## Procédure d'enregistrement (étape 7)
+## Procédure d'enregistrement (étape 6)
 
-1. Assembler la fiche à partir des sorties des étapes 2–6 (audits, contact,
-   courriel).
+1. Assembler la fiche à partir des sorties des étapes 2–5 (audits, contact).
 2. `validate` la fiche → corriger toute erreur signalée.
 3. `add` la fiche → confirmer le message « Fiche enregistrée/mise à jour ».
 4. Seulement ensuite, présenter la livraison finale (ou, si l'utilisateur le
@@ -71,9 +70,7 @@ Options utiles : `--db <chemin>` pour cibler un autre fichier de base ;
 ## Garde-fous
 
 - Le champ `statut` vaut **`À approuver`** par défaut à l'enregistrement. Il ne
-  passe à `Approuvé` / `Envoyé` que sur **instruction humaine explicite** — le
-  script n'envoie **rien** ; il ne fait que stocker.
-- Le champ `courriel_propose.statut` reste **`EN ATTENTE D'APPROBATION`** tant que
-  l'utilisateur n'a pas approuvé.
+  passe à `Approuvé` / `Contacté` / `Écarté` que sur **instruction humaine
+  explicite** — le script n'envoie **rien** ; il ne fait que stocker.
 - Toute donnée non confirmée doit rester marquée `À VÉRIFIER` dans la fiche ; le
   script ne « nettoie » pas ces marqueurs.

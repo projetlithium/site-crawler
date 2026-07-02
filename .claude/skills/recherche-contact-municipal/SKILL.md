@@ -105,6 +105,7 @@ Si introuvable :
 
 Cette recherche vise des **coordonnées professionnelles publiques** de titulaires
 de charges municipales, à des fins de prospection B2G légitime. Respecter la Loi 25
-(protection des renseignements personnels au Québec) et la LCAP (anti-pourriel) :
-consentement/relation d'affaires, identification claire de l'expéditeur et
-mécanisme de désabonnement dans tout courriel — voir `redaction-courriel-prospection`.
+(protection des renseignements personnels au Québec) et la LCAP (anti-pourriel).
+Ce skill ne fait que **rechercher et consigner** le contact ; toute prise de
+contact ultérieure (par l'utilisateur, hors de cet outil) devra respecter ces
+règles : identification claire de l'expéditeur et mécanisme de retrait.

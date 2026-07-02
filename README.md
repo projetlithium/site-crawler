@@ -6,8 +6,10 @@ institutionnelle** au Québec.
 
 Objectif : évaluer **une** municipalité de la **Montérégie** (priorité aux MRC de
 **Brome-Missisquoi** et **La Haute-Yamaska**) dont le **logo** et/ou le **site web**
-est visuellement désuet, puis préparer sa fiche prospect complète et un courriel
-de prospection **à soumettre pour approbation** — jamais envoyé automatiquement.
+est visuellement désuet, et produire une **fiche de diagnostic complète**
+(désuétude logo + site, profil de problème, contact décisionnel, angle d'approche).
+La suite **ne rédige ni n'envoie de courriel** : aucune communication n'est
+transmise à la municipalité.
 
 Le pipeline fonctionne en **mode mono-cible** : une seule municipalité par
 exécution (pas de liste de 10, pas de classement).
@@ -33,8 +35,7 @@ Ville de X »).
 ├── audit-logo-municipal/            Étape 2 — grille de désuétude du logo (7 critères)
 ├── audit-site-web-municipal/        Étape 3 — grille de désuétude du site (10 critères) + site_audit.py
 ├── recherche-contact-municipal/     Étape 5 — DG / comms + courriel, ou démarche téléphonique
-├── redaction-courriel-prospection/  Étape 6 — 3 gabarits (profils A/B/C) + arguments de vente
-└── base-donnees-prospects/          Étape 7 — persistance data/prospects.json + prospect_db.py
+└── base-donnees-prospects/          Étape 6 — persistance data/prospects.json + prospect_db.py
 
 data/                                Base de données des fiches (créée au 1er enregistrement)
 ```
@@ -50,18 +51,18 @@ data/                                Base de données des fiches (créée au 1er
    WCAG, performance, cohérence avec le logo, contenu daté…).
 4. **Qualifier** : `score = 2×critères_logo + 1×critères_site + 3 si incohérence`
    (indicateur de potentiel) ; seuil de prospect valable ≥ 2–3 critères documentés.
-5. **Trouver le contact** (directeur général / responsable des communications) ou
-   préparer la démarche téléphonique.
-6. **Rédiger le courriel** personnalisé selon le profil de vente :
+   Déterminer le **profil de problème dominant** (angle d'approche) :
    - **A** — incohérence visuelle → cohérence & gouvernance de marque
    - **B** — logo techniquement inutilisable → actif technique manquant
    - **C** — image perçue dépassée → positionnement, attractivité, fierté locale
-7. **Enregistrer** la fiche en base **avant** la livraison finale.
+5. **Trouver le contact** (directeur général / responsable des communications) ou
+   préparer la démarche téléphonique.
+6. **Enregistrer** la fiche en base **avant** la livraison finale.
 
 ## Règles non négociables (encodées dans l'orchestrateur)
 
-1. **Aucun envoi sans approbation humaine explicite.** Les skills *produisent* les
-   courriels ; l'humain approuve et envoie.
+1. **Aucune prise de contact sans approbation humaine.** La suite *diagnostique*
+   et *documente* ; elle ne rédige ni n'envoie aucune communication.
 2. **Sauvegarde avant de conclure** — la fiche est persistée avant la livraison
    finale (et avant toute autre cible).
 3. **Zéro généralisation** — chaque constat est spécifique, sourcé (URL + date) ou
@@ -82,6 +83,7 @@ python .claude/skills/base-donnees-prospects/scripts/prospect_db.py export-csv d
 
 ## Conformité
 
-Prospection B2G vers des coordonnées professionnelles publiques. Les courriels
-respectent la **LCAP** (identification de l'expéditeur, mécanisme de retrait) et la
-recherche de contacts respecte la **Loi 25**. Rien n'est envoyé sans validation.
+Prospection B2G vers des coordonnées professionnelles publiques. La recherche de
+contacts respecte la **Loi 25**. La suite ne transmet aucune communication : toute
+prise de contact ultérieure, décidée par l'utilisateur hors de cet outil, devra
+respecter la **LCAP** (identification de l'expéditeur, mécanisme de retrait).

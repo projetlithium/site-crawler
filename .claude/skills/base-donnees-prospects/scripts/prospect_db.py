@@ -37,7 +37,7 @@ def _setup_io() -> None:
 
 REQUIRED = ["municipalite", "mrc", "score", "profil", "contact", "statut"]
 PROFILS = {"A", "B", "C"}
-STATUTS = {"À approuver", "Approuvé", "Envoyé", "Écarté"}
+STATUTS = {"À approuver", "Approuvé", "Contacté", "Écarté"}
 COURRIEL_STATUTS = {"confirmé", "déduit-à-vérifier", "générique", "à obtenir"}
 
 
@@ -183,7 +183,7 @@ def cmd_get(args) -> int:
               f"[{c.get('statut_courriel')}]")
         print(f"  Logo : critères {r.get('audit_logo', {}).get('criteres_coches')}")
         print(f"  Site : critères {r.get('audit_site', {}).get('criteres_coches')}")
-        print(f"  Courriel : {r.get('courriel_propose', {}).get('statut', '—')}")
+        print(f"  Angle : {r.get('angle_approche', '—')}")
     return 0
 
 
@@ -219,7 +219,7 @@ def cmd_export_csv(args) -> int:
     cols = ["municipalite", "mrc", "population", "score", "profil", "statut",
             "criteres_logo", "criteres_site", "contact_nom", "contact_titre",
             "contact_courriel", "statut_courriel", "site_officiel",
-            "courriel_statut"]
+            "angle_approche"]
     with out.open("w", encoding="utf-8-sig", newline="") as fh:
         w = csv.writer(fh)
         w.writerow(cols)
@@ -234,7 +234,7 @@ def cmd_export_csv(args) -> int:
                 ";".join(map(str, (r.get("audit_site", {}) or {}).get("criteres_coches", []))),
                 c.get("nom", ""), c.get("titre", ""), c.get("courriel", ""),
                 c.get("statut_courriel", ""), r.get("site_officiel", ""),
-                (r.get("courriel_propose", {}) or {}).get("statut", ""),
+                r.get("angle_approche", ""),
             ])
     print(f"[OK] Export : {out}  ({len(rows)} ligne(s))")
     return 0

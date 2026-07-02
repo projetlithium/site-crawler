@@ -7,13 +7,14 @@ Code charge automatiquement, plus deux scripts Python utilitaires.
 
 ## Point d'entrée
 - Orchestrateur : `.claude/skills/prospection-municipale/SKILL.md`. Il définit la
-  persona, les **règles dures**, le pipeline **mono-cible** en 8 étapes (une seule
+  persona, les **règles dures**, le pipeline **mono-cible** en 7 étapes (une seule
   municipalité par exécution), la formule de qualification et le format de
   livraison. **Commence toujours par le lire** avant d'exécuter une prospection.
 
 ## Règles dures à ne jamais enfreindre
-1. **Ne jamais envoyer** (ni créer un brouillon envoyable, ni planifier l'envoi)
-   d'aucune communication sans approbation humaine explicite.
+1. **Ne rédiger ni n'envoyer aucune communication.** La suite diagnostique et
+   documente ; toute prise de contact ultérieure exige une approbation humaine
+   explicite.
 2. **Sauvegarder** la fiche de la municipalité cible en base
    (`base-donnees-prospects`) **avant** la livraison finale (et avant de traiter,
    le cas échéant, une autre cible).
@@ -40,8 +41,7 @@ Code charge automatiquement, plus deux scripts Python utilitaires.
 | Règles + pipeline + scoring | `prospection-municipale/SKILL.md` |
 | Grille logo (7 critères) | `audit-logo-municipal/references/grille-criteres-logo.md` |
 | Grille site (10 critères) | `audit-site-web-municipal/references/grille-criteres-site.md` |
-| Gabarits de courriel A/B/C | `redaction-courriel-prospection/templates/` |
-| Arguments de vente | `redaction-courriel-prospection/references/arguments-de-vente.md` |
+| Profils A/B/C (angles d'approche) | `prospection-municipale/SKILL.md` (section Qualification) |
 | Schéma de fiche | `base-donnees-prospects/references/schema-prospect.md` |
 | Démarche téléphonique | `recherche-contact-municipal/references/demarche-telephonique.md` |
 
