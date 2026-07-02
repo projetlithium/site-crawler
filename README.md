@@ -4,28 +4,32 @@ Suite de **compétences Claude Code (skills)** + **orchestrateur** pour le
 développement des affaires d'une agence de design spécialisée en **image de marque
 institutionnelle** au Québec.
 
-Objectif : identifier des municipalités de la **Montérégie** (priorité aux MRC de
+Objectif : évaluer **une** municipalité de la **Montérégie** (priorité aux MRC de
 **Brome-Missisquoi** et **La Haute-Yamaska**) dont le **logo** et/ou le **site web**
-sont visuellement désuets, puis préparer pour chacune une fiche prospect complète
-et un courriel de prospection **à soumettre pour approbation** — jamais envoyé
-automatiquement.
+est visuellement désuet, puis préparer sa fiche prospect complète et un courriel
+de prospection **à soumettre pour approbation** — jamais envoyé automatiquement.
+
+Le pipeline fonctionne en **mode mono-cible** : une seule municipalité par
+exécution (pas de liste de 10, pas de classement).
 
 ## Comment l'utiliser
 
-Dans Claude Code, ouvre ce dépôt et lance simplement :
+Dans Claude Code, ouvre ce dépôt et nomme la municipalité à évaluer :
 
-> « Lance une prospection municipale pour la MRC de Brome-Missisquoi. »
+> « Lance une prospection municipale pour la Ville de Cowansville. »
 
-L'orchestrateur `prospection-municipale` se déclenche et enchaîne les étapes en
-appelant les sous-compétences. Tu peux aussi invoquer une sous-compétence seule
-(p. ex. « audite le logo de la Ville de X »).
+L'orchestrateur `prospection-municipale` se déclenche et enchaîne les étapes sur
+cette seule cible. Si tu ne nommes personne (p. ex. « propose-moi une cible dans
+Brome-Missisquoi »), il suggère quelques candidates et te demande laquelle traiter.
+Tu peux aussi invoquer une sous-compétence seule (p. ex. « audite le logo de la
+Ville de X »).
 
 ## Architecture
 
 ```
 .claude/skills/
-├── prospection-municipale/          ORCHESTRATEUR — persona, règles dures, pipeline, priorisation
-├── recherche-municipalites/         Étape 1 — liste des villes cibles (+ réf. MRC Montérégie)
+├── prospection-municipale/          ORCHESTRATEUR — persona, règles dures, pipeline mono-cible
+├── recherche-municipalites/         Étape 1 — confirme la municipalité cible / propose une shortlist (+ réf. MRC)
 ├── audit-logo-municipal/            Étape 2 — grille de désuétude du logo (7 critères)
 ├── audit-site-web-municipal/        Étape 3 — grille de désuétude du site (10 critères) + site_audit.py
 ├── recherche-contact-municipal/     Étape 5 — DG / comms + courriel, ou démarche téléphonique
@@ -35,29 +39,31 @@ appelant les sous-compétences. Tu peux aussi invoquer une sous-compétence seul
 data/                                Base de données des fiches (créée au 1er enregistrement)
 ```
 
-### Le pipeline
+### Le pipeline (une seule municipalité par exécution)
 
-1. **Cibler** les municipalités des MRC prioritaires.
+1. **Cibler** une municipalité — nommée par l'utilisateur, ou choisie dans une
+   courte shortlist des MRC prioritaires.
 2. **Auditer le logo** (7 critères : dégradés pré-2010, typo bitmap, iconographie
    cliché, palette non WCAG, incohérence des supports, pas de monochrome, pas de
    vectoriel).
 3. **Auditer le site web** (10 critères : non responsive, HTTPS, CMS obsolète,
    WCAG, performance, cohérence avec le logo, contenu daté…).
-4. **Prioriser** : `score = 2×critères_logo + 1×critères_site + 3 si incohérence`.
+4. **Qualifier** : `score = 2×critères_logo + 1×critères_site + 3 si incohérence`
+   (indicateur de potentiel) ; seuil de prospect valable ≥ 2–3 critères documentés.
 5. **Trouver le contact** (directeur général / responsable des communications) ou
    préparer la démarche téléphonique.
 6. **Rédiger le courriel** personnalisé selon le profil de vente :
    - **A** — incohérence visuelle → cohérence & gouvernance de marque
    - **B** — logo techniquement inutilisable → actif technique manquant
    - **C** — image perçue dépassée → positionnement, attractivité, fierté locale
-7. **Enregistrer** la fiche en base **avant** de passer à la suivante.
+7. **Enregistrer** la fiche en base **avant** la livraison finale.
 
 ## Règles non négociables (encodées dans l'orchestrateur)
 
 1. **Aucun envoi sans approbation humaine explicite.** Les skills *produisent* les
    courriels ; l'humain approuve et envoie.
-2. **Sauvegarde avant de continuer** — chaque fiche est persistée avant la
-   municipalité suivante.
+2. **Sauvegarde avant de conclure** — la fiche est persistée avant la livraison
+   finale (et avant toute autre cible).
 3. **Zéro généralisation** — chaque constat est spécifique, sourcé (URL + date) ou
    marqué `À VÉRIFIER`.
 4. **Ton institutionnel** adapté aux élus et fonctionnaires municipaux québécois.

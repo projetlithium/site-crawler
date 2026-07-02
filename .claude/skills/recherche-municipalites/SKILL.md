@@ -1,27 +1,34 @@
 ---
 name: recherche-municipalites
 description: >
-  Constitue et documente la liste des municipalités candidates à la prospection,
-  en Montérégie, avec priorité aux MRC de Brome-Missisquoi et de La Haute-Yamaska.
-  À utiliser à l'étape 1 du pipeline de prospection municipale, ou seul pour
-  dresser/valider une liste de villes cibles avec leur population, leur MRC et
-  l'URL de leur site officiel. Mots-clés : liste de municipalités, MRC,
-  Montérégie, ciblage, territoire, population, site officiel.
+  Confirme et documente LA municipalité cible d'une prospection (statut officiel,
+  MRC, population, URL du site), en Montérégie, priorité aux MRC de Brome-Missisquoi
+  et de La Haute-Yamaska. Si aucune municipalité n'est nommée, propose une courte
+  liste de candidates plausibles pour que l'utilisateur en choisisse une. À utiliser
+  à l'étape 1 du pipeline de prospection municipale. Mots-clés : municipalité cible,
+  MRC, Montérégie, ciblage, territoire, population, site officiel.
 ---
 
 # Recherche de municipalités candidates
 
 ## Objectif
 
-Produire une liste **vérifiable** de municipalités candidates, avec pour chacune
-les données de cadrage nécessaires aux étapes suivantes du pipeline.
+Le pipeline fonctionne en **mode mono-cible** : on traite **une** municipalité par
+exécution. Ce skill sert donc à :
+
+- **Confirmer** la municipalité nommée par l'utilisateur (statut officiel, MRC,
+  population, URL du site) avec des données **vérifiables et sourcées** ; ou
+- **Proposer une courte liste** (3–5) de candidates plausibles des MRC
+  prioritaires si aucune n'est nommée, pour que l'utilisateur en **choisisse une**.
+
+Une seule cible est ensuite transmise aux étapes 2–8.
 
 ## Périmètre et priorité
 
 1. **Priorité 1** — MRC de **Brome-Missisquoi**.
 2. **Priorité 2** — MRC de **La Haute-Yamaska**.
-3. **Élargissement** — autres MRC de la **Montérégie** uniquement si le TOP 10
-   n'est pas atteint avec les priorités 1 et 2.
+3. **Élargissement** — autres MRC de la **Montérégie** seulement si aucune cible
+   pertinente ne ressort des priorités 1 et 2.
 
 Le fichier `references/mrc-monteregie.md` liste les municipalités connues de ces
 MRC comme point de départ. **Ce n'est pas une source primaire** : confirme chaque
@@ -66,12 +73,17 @@ de services de communication, refontes récentes déjà faites).
 
 ## Sortie
 
-Une liste structurée transmise à l'orchestrateur, prête pour l'audit :
+**Cas 1 — municipalité nommée :** la fiche de cadrage de la **cible unique**,
+transmise à l'orchestrateur pour l'audit :
 
 ```
-- Municipalité | MRC | Population (année, source) | Site officiel | Notes de qualification
+Municipalité | MRC | Population (année, source) | Site officiel | Notes de qualification
 ```
 
-N'attribue **aucun score** ici — l'audit (étapes 2–3) et la priorisation
-(étape 4) s'en chargent. Ta responsabilité est l'**exhaustivité et l'exactitude**
-du bassin de candidates.
+**Cas 2 — aucune municipalité nommée :** une courte liste (3–5) de candidates au
+même format, **présentée à l'utilisateur pour qu'il en choisisse une**. Ne pas
+lancer l'audit tant qu'une seule cible n'est pas retenue.
+
+N'attribue **aucun score** ici — l'audit (étapes 2–3) et la qualification
+(étape 4) s'en chargent. Ta responsabilité est l'**exactitude** des données de
+cadrage de la cible.

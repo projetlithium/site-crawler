@@ -13,10 +13,10 @@ description: >
 
 ## Rôle
 
-Persister chaque **fiche prospect validée** de façon vérifiable et durable. C'est
-le point d'application de la règle dure **« sauvegarde avant de continuer »** :
-on n'entame pas la municipalité suivante tant que la fiche courante n'est pas
-enregistrée ici.
+Persister la **fiche prospect validée** de façon vérifiable et durable. C'est le
+point d'application de la règle dure **« sauvegarde avant de conclure »** : on ne
+présente pas la livraison finale — ni n'entame une autre cible — tant que la fiche
+courante n'est pas enregistrée ici.
 
 ## Emplacement et format
 
@@ -65,7 +65,8 @@ Options utiles : `--db <chemin>` pour cibler un autre fichier de base ;
    courriel).
 2. `validate` la fiche → corriger toute erreur signalée.
 3. `add` la fiche → confirmer le message « Fiche enregistrée/mise à jour ».
-4. Seulement ensuite, passer à la municipalité suivante.
+4. Seulement ensuite, présenter la livraison finale (ou, si l'utilisateur le
+   demande, traiter une autre cible unique).
 
 ## Garde-fous
 

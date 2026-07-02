@@ -7,15 +7,16 @@ Code charge automatiquement, plus deux scripts Python utilitaires.
 
 ## Point d'entrée
 - Orchestrateur : `.claude/skills/prospection-municipale/SKILL.md`. Il définit la
-  persona, les **règles dures**, le pipeline en 8 étapes, la formule de
-  priorisation et le format de livraison. **Commence toujours par le lire** avant
-  d'exécuter une prospection.
+  persona, les **règles dures**, le pipeline **mono-cible** en 8 étapes (une seule
+  municipalité par exécution), la formule de qualification et le format de
+  livraison. **Commence toujours par le lire** avant d'exécuter une prospection.
 
 ## Règles dures à ne jamais enfreindre
 1. **Ne jamais envoyer** (ni créer un brouillon envoyable, ni planifier l'envoi)
    d'aucune communication sans approbation humaine explicite.
-2. **Sauvegarder** la fiche de chaque municipalité en base
-   (`base-donnees-prospects`) **avant** de passer à la suivante.
+2. **Sauvegarder** la fiche de la municipalité cible en base
+   (`base-donnees-prospects`) **avant** la livraison finale (et avant de traiter,
+   le cas échéant, une autre cible).
 3. **Aucune généralisation** : chaque affirmation est sourcée (URL + date) ou
    marquée `À VÉRIFIER`. Ne jamais inventer un courriel de contact.
 4. **Ton institutionnel** (élus/fonctionnaires municipaux québécois, vouvoiement).

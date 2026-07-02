@@ -47,7 +47,7 @@
 
 ## Élargissement — autres MRC de la Montérégie
 
-À utiliser **seulement** si le TOP 10 n'est pas atteint avec les deux MRC
+À utiliser **seulement** si aucune cible pertinente ne ressort des deux MRC
 prioritaires. MRC montérégiennes : Acton, Le Haut-Richelieu, La Vallée-du-Richelieu,
 Rouville, Les Maskoutains, Pierre-De Saurel, Marguerite-D'Youville,
 La Haute-Yamaska, Brome-Missisquoi, Le Haut-Saint-Laurent, Beauharnois-Salaberry,
