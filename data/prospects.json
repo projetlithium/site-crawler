@@ -1,0 +1,81 @@
+[
+  {
+    "municipalite": "Cowansville",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 16906,
+      "annee": 2024,
+      "source": "Décret 1792-2024 (18 décembre 2024), Gazette officielle du Québec — https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2024F/84713.pdf (consulté 2026-07-13)"
+    },
+    "site_officiel": "https://www.cowansville.ca/",
+    "score": 4,
+    "profil": "A",
+    "audit_logo": {
+      "criteres_coches": [
+        3,
+        5
+      ],
+      "score_logo": 2,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": 3,
+          "constat": "Les armoiries officielles de Cowansville, présentées sur le site municipal, cumulent une couronne crénelée, des branches d'érable, deux engrenages, une corne postale et une poignée de main sur une bande ondulée — un blason multi-symboles surchargé, au sens strict du critère (« blason/écusson surchargé... symboles fourre-tout : engrenage, feuille d'érable... »).",
+          "source": "cowansville.ca, pages « Portrait de la municipalité » et « Historique » (contenu relayé via recherche web, non refetché directement) — https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite et https://www.cowansville.ca/vie-municipale/decouvrir/historique (consulté 2026-07-13)"
+        },
+        {
+          "critere": 5,
+          "constat": "Le site officiel présente CÔTE À CÔTE deux identités visuelles distinctes de la ville : (1) un « logo » plus contemporain, inspiré de la carte géographique de Cowansville, aux couleurs délibérément choisies pour se démarquer du bleu/vert municipal habituel, et (2) des « armoiries » héraldiques traditionnelles (voir critère 3). La coexistence officielle de deux systèmes d'identité distincts, documentée sur la même page du site, est un signal direct d'incohérence potentielle — reste à confirmer VISUELLEMENT lequel des deux apparaît réellement sur le site web actif, les véhicules, la papeterie et la signalisation (voir limite d'accès ci-dessous).",
+          "source": "cowansville.ca, page « Portrait de la municipalité » (contenu relayé via recherche web) — https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite (consulté 2026-07-13)"
+        }
+      ],
+      "sources": [
+        "https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite",
+        "https://www.cowansville.ca/vie-municipale/decouvrir/historique"
+      ]
+    },
+    "audit_site": {
+      "url": "https://www.cowansville.ca/",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "note": "site_audit.py n'a pas pu s'exécuter : la requête HTTP a échoué avec une erreur 403 imposée par la politique réseau de l'environnement d'exécution (voir notes). Aucun signal technique automatique (HTTPS, viewport, CMS, copyright, alt, favicon) n'a donc pu être mesuré directement dans cette exécution."
+      },
+      "constats": [
+        {
+          "critere": "info (non coché)",
+          "constat": "Le site cowansville.ca a été refondu en 2021 par la firme Blanko (approche mobile-first, contrat de 25 500 $), ce qui va plutôt à l'encontre d'un verdict de désuétude technique du site à ce stade (site relativement récent, 5 ans). Des procès-verbaux du conseil et actualités récentes (2025-2026) montrent un site à jour éditorialement.",
+          "source": "Journal Le Guide de Cowansville, « Le site web de la Ville se refait une beauté », 22 juin 2021 — https://www.journalleguide.com/2021/06/22/le-site-web-de-la-ville-se-refait-une-beaute/ ; procès-verbaux 2025-2026 sur cowansville.ca (consulté 2026-07-13)"
+        }
+      ],
+      "sources": [
+        "https://www.journalleguide.com/2021/06/22/le-site-web-de-la-ville-se-refait-une-beaute/",
+        "https://www.cowansville.ca/"
+      ]
+    },
+    "contact": {
+      "nom": "À obtenir (candidats identifiés : Patricia Néron ou Fanny Poisson selon la source)",
+      "titre": "Coordonnatrice événements et communications (selon organigramme municipal, nov. 2024) — noms concurrents trouvés selon la source, non départagés faute d'inspection directe",
+      "courriel": null,
+      "statut_courriel": "à obtenir",
+      "telephone": "450 263-0141 (ligne principale de l'hôtel de ville, à confirmer)",
+      "source": "Organigrammes municipaux PDF (cowansville.ca/storage/.../organigramme...) relayés via recherche web, non refetchés directement — https://www.cowansville.ca/nous-joindre (consulté 2026-07-13). DG identifié : Claude Lalonde ; Greffière : Julie Lamarche ; Trésorière : Josée Tassé (à reconfirmer, ordre de priorité : communications > DG > greffier-trésorier).",
+      "demarche_telephonique": "Appeler la ligne principale 450 263-0141 (créneau suggéré : mardi-jeudi 9h-11h ou 13h30-16h). Demander le nom, le titre exact et le courriel direct de la personne responsable des communications (préciser : « à défaut, la direction générale »). Confirmer l'orthographe. Ne jamais improviser un argumentaire de vente au téléphone — objectif limité à l'obtention du contact. Script complet : recherche-contact-municipal/references/demarche-telephonique.md."
+    },
+    "angle_approche": "Cohérence et gouvernance de marque (profil A) : la ville documente elle-même, sur son propre site, deux identités visuelles distinctes (armoiries héraldiques traditionnelles et logo contemporain) — un terrain propice à une conversation sur la clarification et l'unification de l'image de marque plutôt que sur un remplacement pur et simple.",
+    "sources": [
+      "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2024F/84713.pdf",
+      "https://www.mrcbm.qc.ca/les-municipalites/cowansville",
+      "https://www.cowansville.ca/",
+      "https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite",
+      "https://www.cowansville.ca/vie-municipale/decouvrir/historique",
+      "https://www.journalleguide.com/2021/06/22/le-site-web-de-la-ville-se-refait-une-beaute/",
+      "https://www.cowansville.ca/nous-joindre"
+    ],
+    "statut": "À approuver",
+    "notes": "LIMITE MAJEURE DE CETTE EXÉCUTION : l'outil WebFetch et le script site_audit.py ont été bloqués pour TOUTE requête HTTPS sortante dans cet environnement (erreur 403 confirmée par le diagnostic du proxy — /root/.ccr/README.md — pour cowansville.ca, sutton.ca, ville.lac-brome.qc.ca, ville.farnham.qc.ca, et même pour des hôtes neutres comme exemple.com et Wikipédia). Aucune inspection visuelle directe du logo, du favicon, du rendu de page ou du code source n'a donc pu être réalisée dans cette exécution. Tous les constats ci-dessus proviennent exclusivement de résumés de recherche web (WebSearch), qui semblent reformuler le contenu textuel de pages déjà indexées, mais qui NE permettent PAS de confirmer visuellement les critères de dégradé, biseau, contraste WCAG, mise en page réactive, structure HTML, etc. Les critères non cochés dans cette fiche ne signifient donc PAS que la ville les respecte : ils sont marqués À VÉRIFIER par manque d'accès, pas par absence du problème. Un audit visuel complémentaire (accès web direct, capture d'écran, inspection du code source) est fortement recommandé avant toute décision d'approche.\n\nCHOIX DE LA CIBLE — municipalités écartées et pourquoi (reconnaissance comparative, 2026-07-13, MRC Brome-Missisquoi puis Haute-Yamaska) :\n- Bromont : nouvelle image de marque conçue en 2019 par l'agence Lithium marketing (soit notre propre agence) — hors cible, conflit direct.\n- Farnham : nouveau logo dévoilé pour le 150e anniversaire, entrée en usage très récente (autour du 1er janvier, selon L'Avenir et des Rivières) — rebranding déjà en cours/tout juste livré.\n- Dunham : nouvelle image de marque et nouveau site dévoilés en 2022 (La Voix de l'Est, 15 février 2022) — trop récent.\n- Lac-Brome : nouveau site web lancé le 19 décembre 2024 (partenariat avec la firme Blanko) — site trop récent pour un diagnostic de désuétude technique.\n- Sutton : site web refondu très récemment (agence Humains, article « Le site web de la Ville de Sutton fait peau neuve! ») — site déjà modernisé ; aucune preuve trouvée d'une refonte de logo, mais la fraîcheur du site limite l'argumentaire.\n- Bedford (Ville) : nouvelle image de marque adoptée vers 2019, puis signalisation physique alignée sur ce nouveau logo en 2023 (188 panneaux remplacés, L'Avenir et des Rivières, 23 mars 2023) — démarche de cohérence de marque déjà engagée et complétée.\n- Waterloo (Haute-Yamaska) : nouvelle image de marque complétée en 2021 (#Waterlooensemble) — trop récent.\n→ Cowansville retenue : chef-lieu de la MRC (population la plus importante du groupe restant, 16 906 hab. en 2024), aucune preuve trouvée d'une refonte de logo ou d'armoiries, et documentation officielle d'une coexistence de deux identités visuelles distinctes sur son propre site — signal concret d'incohérence de marque, même si sa portée exacte reste à confirmer visuellement.",
+    "date_creation": "2026-07-13",
+    "date_maj": "2026-07-13"
+  }
+]
