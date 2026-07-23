@@ -1,0 +1,53 @@
+[
+  {
+    "municipalite": "Ville de Bedford",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 2558,
+      "annee": 2021,
+      "source": "Recensement Statistique Canada 2021, via Wikipédia « Bedford (Québec) » (https://fr.wikipedia.org/wiki/Bedford_(Qu%C3%A9bec)) et Répertoire des municipalités du MAMH, fiche 46035 (https://www.mamh.gouv.qc.ca/repertoire-des-municipalites/fiche/municipalite/46035/) — consultés via WebSearch le 2026-07-23, WebFetch direct impossible (voir notes)."
+    },
+    "site_officiel": "https://ville.bedford.qc.ca",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [],
+      "sources": [],
+      "note_limitation": "AUDIT NON RÉALISÉ. Aucune image du logo officiel n'a pu être inspectée dans cette session : WebFetch et toute requête réseau directe (curl, urllib) sont bloqués par la politique d'egress de l'environnement (403 confirmé même sur un hôte neutre de contrôle, example.com, et sur ville.bedford.qc.ca, fr.wikipedia.org). Aucun des 7 critères n'a donc été coché — ceci NE SIGNIFIE PAS que le logo est conforme, seulement qu'aucun constat visuel sourcé n'a pu être produit. À VÉRIFIER manuellement (capture d'écran ou navigateur) avant toute décision commerciale."
+    },
+    "audit_site": {
+      "url": "https://ville.bedford.qc.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": null,
+      "constats": [],
+      "sources": [],
+      "note_limitation": "AUDIT NON RÉALISÉ via scripts/site_audit.py : le script échoue avec 'HTTP Error 403: Forbidden' car il dépend du même accès réseau bloqué (confirmé le 2026-07-23). Signaux indirects observés via WebSearch (non équivalents à une inspection visuelle) : le site est indexé en HTTPS (ex. https://ville.bedford.qc.ca/actualites/..., consulté 2026-07-23) ; l'architecture est WordPress (chemins /wp-content/uploads/ visibles dans des URLs indexées, ex. https://ville.bedford.qc.ca/wp-content/uploads/2025/09/ODJ-PV_06-2025.pdf, consulté 2026-07-23) ; du contenu récent est indexé (actualité 'nouvel hôtel de ville' janvier 2026, 'Politique familiale municipale 2026-2030'), ce qui suggère un site activement maintenu plutôt qu'à l'abandon. Ces indices n'ont PAS été retenus comme critères cochés faute d'inspection visuelle directe (mise en page, responsive, accessibilité, cohérence logo/site restent À VÉRIFIER)."
+    },
+    "contact": {
+      "nom": "Richard Joyal",
+      "titre": "Directeur général et trésorier",
+      "courriel": "richard.joyal@ville.bedford.qc.ca",
+      "statut_courriel": "confirmé",
+      "telephone": "450-248-2440",
+      "source": "Page officielle « Nomination de Richard Joyal à titre de directeur général », https://ville.bedford.qc.ca/actualites/nomination-de-richard-joyal-a-titre-de-directeur-general/ ; corroboré par La Voix de l'Est, https://www.lavoixdelest.ca/2021/03/18/richard-joyal-devient-dg-de-bedford-829ac33e9d7678c669ad967323c5d412/ (consultés via WebSearch le 2026-07-23 — WebFetch direct impossible dans cette session, voir notes ; une vérification visuelle rapide de la page par un humain est recommandée avant tout envoi).",
+      "demarche_telephonique": null
+    },
+    "angle_approche": "NON DÉTERMINÉ DE FAÇON FIABLE — profil C (image perçue dépassée) retenu à titre PROVISOIRE seulement, sur la base d'un indice indirect (nouvel hôtel de ville inauguré en janvier 2026 sans mention trouvée d'un rafraîchissement d'image de marque concomitant), PAS sur un audit visuel réel du logo. Ne pas utiliser comme argument de vente tant que l'audit visuel (étapes 2-3) n'a pas été complété par un humain ou dans un environnement avec accès réseau fonctionnel.",
+    "sources": [
+      "https://www.mamh.gouv.qc.ca/repertoire-des-municipalites/fiche/municipalite/46035/ (consulté via WebSearch, 2026-07-23)",
+      "https://fr.wikipedia.org/wiki/Bedford_(Qu%C3%A9bec) (consulté via WebSearch, 2026-07-23)",
+      "https://ville.bedford.qc.ca (consulté via WebSearch, 2026-07-23 — WebFetch direct bloqué)",
+      "https://ville.bedford.qc.ca/actualites/nomination-de-richard-joyal-a-titre-de-directeur-general/ (consulté via WebSearch, 2026-07-23)",
+      "https://www.lavoixdelest.ca/2021/03/18/richard-joyal-devient-dg-de-bedford-829ac33e9d7678c669ad967323c5d412/ (consulté via WebSearch, 2026-07-23)"
+    ],
+    "statut": "À approuver",
+    "notes": "LIMITATION D'ENVIRONNEMENT MAJEURE (2026-07-23) : dans cette session, WebFetch et toute requête réseau sortante directe (y compris scripts/site_audit.py, qui fait de l'urllib) sont bloqués par la politique d'egress — confirmé par échec HTTP 403 sur ville.bedford.qc.ca, fr.wikipedia.org, ET sur un hôte de contrôle neutre (example.com). Seul WebSearch fonctionne. En conséquence, les étapes 2 (audit logo, 7 critères) et 3 (audit site, 10 critères) du pipeline n'ont PAS pu être complétées avec des constats visuels/techniques sourcés — score = 0, ce qui NE SATISFAIT PAS le seuil de qualification (≥2-3 critères documentés) fixé par l'orchestrateur. Bedford a été retenue comme cible de CADRAGE (ciblage à jour, pas de refonte récente trouvée contrairement à Cowansville et Farnham qui ont toutes deux relancé leur image en 2025-2026 pour leur 150e anniversaire, pas de fusion en cours, contact décisionnel confirmé), mais NE DOIT PAS être traitée comme un prospect qualifié tant qu'un audit visuel réel (humain avec navigateur, ou session avec accès réseau) n'a pas été réalisé. Ville de Bedford a inauguré un nouvel hôtel de ville le 12 janvier 2026 (26, rue de la Rivière) sans qu'aucune mention d'un rafraîchissement de logo/image de marque concomitant n'ait été trouvée — piste à explorer lors de l'audit visuel réel. Cowansville et Farnham ont été écartées : toutes deux ont dévoilé un nouveau logo en 2025/2026 dans le cadre de leur 150e anniversaire (sources : lavoixdelest.ca et laveniretdesrivieres.com, consultées 2026-07-23).",
+    "date_creation": "2026-07-23",
+    "date_maj": "2026-07-23"
+  }
+]
