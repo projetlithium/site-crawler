@@ -1,0 +1,79 @@
+[
+  {
+    "municipalite": "Saint-Armand",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 1222,
+      "annee": "non précisée dans l'extrait consulté (À VÉRIFIER)",
+      "source": "Répertoire des municipalités, MAMH, fiche municipalité (code géographique 46017) — consulté via recherche web le 2026-08-13 (https://www.mamh.gouv.qc.ca/repertoire-des-municipalites/fiche/municipalite/46017/)"
+    },
+    "site_officiel": "http://www.municipalite.saint-armand.qc.ca",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": 3,
+          "constat": "NON COCHÉ FORMELLEMENT (image non consultable dans cet environnement). Signal indirect seulement : plusieurs sources secondaires (page « Armoiries de Saint-Armand » sur grandquebec.com, présence dans l'Armorial des municipalités du Québec de la Société généalogique du Québec) confirment que l'identité visuelle officielle de la municipalité s'appuie sur des armoiries héraldiques (blason), un registre visuel classiquement daté — mais le sous-critère « surchargé / illisible en petit » n'a pas pu être vérifié visuellement.",
+          "source": "https://grandquebec.com/armoiries-blasons/armoiries-st-armand/ (snippet consulté via recherche web, 2026-08-13) ; https://www.sgq.qc.ca/client_file/upload/Heraldique/Armorial/ (mentionné dans les résultats de recherche, non ouvert directement)"
+        }
+      ],
+      "sources": [
+        "https://grandquebec.com/armoiries-blasons/armoiries-st-armand/",
+        "http://www.municipalite.saint-armand.qc.ca/"
+      ],
+      "limitation_technique": "AUDIT LOGO NON COMPLÉTÉ : dans cette exécution automatisée, l'outil WebFetch a retourné l'erreur 'EGRESS_BLOCKED' sur tous les domaines testés (y compris un domaine de contrôle neutre, www.example.com), et aucune image du logo n'a donc pu être consultée directement. Conformément à la règle de rigueur du skill audit-logo-municipal (« si tu ne trouves aucune image exploitable, ne devine pas »), aucun des 7 critères n'est coché formellement. Une vérification manuelle (accès direct au site officiel et à Wikipédia, ou appel à la municipalité pour obtenir la charte graphique) est requise avant de conclure sur ce volet."
+    },
+    "audit_site": {
+      "url": "http://www.municipalite.saint-armand.qc.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "statut_execution": "ÉCHEC — voir limitation_technique",
+        "commande": "python .claude/skills/audit-site-web-municipal/scripts/site_audit.py http://www.municipalite.saint-armand.qc.ca",
+        "erreur": "HTTP Error 403: Forbidden (requête bloquée par le proxy de sortie réseau de l'environnement d'exécution)"
+      },
+      "constats": [
+        {
+          "critere": 3,
+          "constat": "NON COCHÉ FORMELLEMENT. Signal indirect seulement : au moins 6 pages distinctes du site sont indexées par le moteur de recherche exclusivement en http:// (non https://) au 2026-08-13 (ex. page d'accueil, /conseil-municipal/, /organigramme/, /agenda/, /mot-du-maire/, /cartographie-statistiques/). Ceci peut refléter soit une absence réelle de redirection HTTPS forcée, soit simplement un index de moteur de recherche non à jour — à confirmer par une visite directe et l'exécution de site_audit.py depuis un environnement avec accès réseau complet.",
+          "source": "Résultats de recherche web agrégés, consultés le 2026-08-13 (requêtes multiples sur le domaine municipalite.saint-armand.qc.ca)"
+        }
+      ],
+      "sources": [
+        "http://www.municipalite.saint-armand.qc.ca/",
+        "http://www.municipalite.saint-armand.qc.ca/wp-content/uploads/sites/82/2023/05/Voie%20Municipale%20Volume%2079%20VF.pdf"
+      ],
+      "limitation_technique": "AUDIT SITE NON COMPLÉTÉ : le script scripts/site_audit.py a été exécuté (commande ci-dessus) et a échoué avec 'HTTP Error 403: Forbidden', causé par le proxy de sortie réseau de cet environnement d'exécution automatisé qui bloque les requêtes HTTP directes vers ce domaine (confirmé par un test de contrôle : curl vers plusieurs domaines neutres — dont www.google.com et fr.wikipedia.org — échoue de façon identique avec un blocage au niveau du tunnel CONNECT, HTTP 403). WebFetch a échoué avec la même erreur EGRESS_BLOCKED. Aucun des 10 critères de la grille n'a donc pu être coché avec un constat directement observé. Élément de contexte non retenu comme critère faute de confirmation de l'état actuel : un bulletin municipal (« La Voie Municipale ») référencé dans les résultats de recherche indique qu'un mandat de refonte du site a été donné vers 2012-2013 en raison d'une technologie jugée désuète par le conseil (coût ~10 000 $) ; si aucune refonte n'a eu lieu depuis, le site aurait donc une architecture visuelle d'environ 13 ans — mais ceci n'est PAS confirmé pour l'état actuel (2026) et ne doit pas être traité comme un critère coché."
+    },
+    "contact": {
+      "nom": "À obtenir",
+      "titre": "Direction générale (fonction, titulaire non confirmé)",
+      "courriel": "dga@municipalite.saint-armand.qc.ca",
+      "statut_courriel": "générique",
+      "telephone": "450 248-2344 (poste 224 rapporté en 2020 pour la direction générale — à reconfirmer)",
+      "source": "Adresse fonctionnelle dga@municipalite.saint-armand.qc.ca rapportée dans un bulletin ADMQ (ADMQ Scribe, vol. 45, no 3, septembre 2020) associée à Mme Nicole Flamez, alors 'Directrice générale, greffière et trésorière adjointe' ; TOUTEFOIS plusieurs articles de presse documentent un roulement important au poste de direction générale de Saint-Armand entre 2019 et 2021 (ex. 'Important roulement de personnel à Saint-Armand', lavoixdelest.ca, 2020-01-14 ; 'Une nouvelle directrice générale à Saint-Armand' — Louise Sisla-Héroux, entrée en poste puis démission en juillet 2020 pour raisons personnelles, lavoixdelest.ca, 2020-07-31 ; 'Départ de la directrice générale de Saint-Armand' et 'La Municipalité de Saint-Armand toujours en mode recrutement', laveniretdesrivieres.com, dates exactes non capturées dans les extraits de recherche). Le nom du ou de la titulaire actuel(le) (2025-2026) N'EST PAS confirmé — aucun nom n'est avancé dans la fiche pour éviter d'inventer un contact obsolète.",
+      "demarche_telephonique": "Appeler la ligne principale de l'hôtel de ville au 450 248-2344 (lun-jeu, 9h-12h et 13h-16h selon les heures publiées) et demander le nom et le courriel actuels de la direction générale ou de la personne responsable des communications, avant tout envoi. Script standard : voir .claude/skills/recherche-contact-municipal/references/demarche-telephonique.md. Confirmer explicitement l'orthographe du nom et du courriel."
+    },
+    "angle_approche": "PROVISOIRE, NON CONFIRMÉ — hypothèse de travail : identité fondée sur des armoiries héraldiques classiques (registre visuel daté, profil C — image perçue dépassée), à valider par un audit visuel direct.",
+    "sources": [
+      "https://www.mamh.gouv.qc.ca/repertoire-des-municipalites/fiche/municipalite/46017/ (consulté 2026-08-13)",
+      "https://www.mrcbm.qc.ca/les-municipalites/saint-armand (consulté 2026-08-13)",
+      "https://grandquebec.com/armoiries-blasons/armoiries-st-armand/ (consulté 2026-08-13)",
+      "http://www.municipalite.saint-armand.qc.ca/ (consulté 2026-08-13, indexation moteur de recherche seulement — page non chargée directement)",
+      "https://www.lavoixdelest.ca/2020/01/14/important-roulement-de-personnel-a-saint-armand-5f405eb166aabd526f90b3100d01c97f/ (consulté 2026-08-13)",
+      "https://www.lavoixdelest.ca/2020/07/31/une-nouvelle-directrice-generale-a-saint-armand-ed141e9df56999d34d08e3fe245db4ef/ (consulté 2026-08-13)",
+      "https://www.laveniretdesrivieres.com/actualite/depart-de-la-directrice-generale-de-saint-armand/ (consulté 2026-08-13)",
+      "https://www.laveniretdesrivieres.com/actualites/la-municipalite-de-saint-armand-toujours-en-mode-recrutement/ (consulté 2026-08-13)",
+      "https://admq.qc.ca/wp-content/uploads/2021/03/106ADMQ_Scribe_Vol45_No3_Septembre_2020_FINAL.pdf (consulté 2026-08-13)"
+    ],
+    "statut": "À approuver",
+    "notes": "FICHE PARTIELLE / DIAGNOSTIC INCOMPLET. Cette exécution était une tâche planifiée automatique sans utilisateur en ligne, dans un environnement où l'accès réseau direct (WebFetch et requêtes HTTP sortantes, y compris scripts/site_audit.py) est bloqué par la politique de sortie réseau (proxy egress) — confirmé par des tests de contrôle sur des domaines neutres (www.example.com, www.google.com, fr.wikipedia.org), tous bloqués de façon identique. Seul l'outil de recherche web (WebSearch, résultats indexés/résumés) est demeuré disponible. En conséquence : (1) le LOGO officiel n'a pas pu être visionné directement — aucun des 7 critères de la grille logo n'est coché formellement ; (2) le SITE WEB n'a pas pu être audité techniquement (site_audit.py a échoué : HTTP 403) ni visuellement — aucun des 10 critères de la grille site n'est coché formellement ; (3) le SCORE (0) et le PROFIL (C, provisoire) NE REFLÈTENT PAS une absence réelle de désuétude, mais l'impossibilité de la documenter dans cet environnement précis. Des signaux INDIRECTS et NON RETENUS au score méritent une vérification prioritaire lors d'une prochaine exécution avec accès réseau complet : (a) identité visuelle basée sur des armoiries héraldiques (registre classique/daté) ; (b) dernière refonte majeure du site documentée remonterait à ~2012-2013 (bulletin municipal 'La Voie Municipale') ; (c) URLs du site indexées en http:// (non https://) par le moteur de recherche sur au moins 6 pages ; (d) roulement important et documenté du poste de direction générale (2019-2021), statut 2025-2026 non confirmé — le contact nominatif n'a PAS été renseigné pour éviter d'inventer une information obsolète, une adresse générique fonctionnelle (dga@...) est fournie à la place, avec démarche téléphonique recommandée. RECOMMANDATION : relancer les étapes 2, 3 et 5 du pipeline sur cette même cible (Saint-Armand) dans une session disposant d'un accès réseau sortant complet (WebFetch fonctionnel) avant toute approbation. Aucune communication n'a été transmise à la municipalité.",
+    "date_creation": "2026-08-13",
+    "date_maj": "2026-08-13"
+  }
+]
