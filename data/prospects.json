@@ -1,0 +1,83 @@
+[
+  {
+    "municipalite": "Cowansville",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 16434,
+      "annee": 2024,
+      "source": "MAMH, Profil financier 2023-2024 - Ville de Cowansville (https://www.mamh.gouv.qc.ca/documentsfinanciersweb/Profil-financier-2023-2024-46080.pdf), consulté via recherche web le 2026-09-16"
+    },
+    "site_officiel": "https://www.cowansville.ca",
+    "score": 4,
+    "profil": "A",
+    "audit_logo": {
+      "criteres_coches": [
+        3,
+        5
+      ],
+      "score_logo": 2,
+      "vectoriel_trouve": true,
+      "constats": [
+        {
+          "critere": 3,
+          "constat": "Les armoiries officielles de Cowansville combinent une iconographie héraldique générique et datée : roues dentées/engrenages (symbole de l'industrie), branches de feuilles d'érable stylisées, couronne murale à tours crénelées et cor de chasse. Registre visuel interchangeable avec de nombreuses autres municipalités québécoises, typique des armoriaux municipaux pré-2000.",
+          "source": "Armorial des municipalités du Québec, Tome I (printemps 2023), p.61 (https://www.sgq.qc.ca/client_file/upload/Heraldique/Armorial/Armorial_des_municipalites-2023_T1_V3-2.pdf) ; description recoupée avec la page officielle « Portrait de la municipalité » (https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite). Contenu obtenu via recherche web (WebSearch) le 2026-09-16 — accès direct au site et au PDF non effectué (voir note méthodologique)."
+        },
+        {
+          "critere": 5,
+          "constat": "La page officielle « Portrait de la municipalité » présente deux symboles municipaux concurrents sans hiérarchie claire : (1) les armoiries traditionnelles décrites ci-dessus, et (2) un « logo » distinct, dit inspiré d'une carte géographique et de mains qui s'unissent, dans des couleurs explicitement choisies pour se démarquer du bleu-vert « habituel » des municipalités. Les deux identités coexistent comme symboles officiels sans qu'une politique d'usage par support (site, papeterie, véhicules, panneaux) ne soit documentée publiquement.",
+          "source": "https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite — contenu obtenu via recherche web (WebSearch) le 2026-09-16. À VÉRIFIER par une lecture directe de la page et une comparaison visuelle site/véhicules/papeterie/avis publics avant toute utilisation commerciale : l'accès direct (WebFetch, script site_audit.py) était bloqué par la politique réseau de cet environnement d'exécution."
+        }
+      ],
+      "sources": [
+        "https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite",
+        "https://www.sgq.qc.ca/client_file/upload/Heraldique/Armorial/Armorial_des_municipalites-2023_T1_V3-2.pdf",
+        "https://commons.wikimedia.org/wiki/File:Blason_ville_ca_Cowansville_(Qu%C3%A9bec).svg"
+      ]
+    },
+    "audit_site": {
+      "url": "https://www.cowansville.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "note": "site_audit.py n'a pas pu être exécuté : la politique réseau (proxy egress) de cet environnement bloque toute connexion sortante vers www.cowansville.ca (403 CONNECT, confirmé via le statut du proxy). Aucun signal technique automatique (HTTPS, viewport, generator, alt, copyright) n'a donc pu être collecté."
+      },
+      "constats": [
+        {
+          "critere": "aucun coché — élément contextuel",
+          "constat": "Le site cowansville.ca actuel a été relancé le 15 juin 2021 (refonte complète annoncée par communiqué officiel), sur la plateforme municipale « Voilà! ». Cet élément va plutôt à l'encontre d'un diagnostic de désuétude technique du site et n'a pas été retenu comme critère coché ; aucune preuve de non-responsivité, de CMS obsolète ou de contenu abandonné n'a pu être rassemblée par recherche web.",
+          "source": "Communiqué officiel « La Ville dévoile le cowansville.ca » (https://www.cowansville.ca/storage/app/media/actualites/communique-lancement-site-internet-15juin2021.pdf) et article « Le site web de la Ville se refait une beauté », Journal Le Guide, 22 juin 2021 (https://www.journalleguide.com/2021/06/22/le-site-web-de-la-ville-se-refait-une-beaute/) — consultés via recherche web le 2026-09-16."
+        }
+      ],
+      "sources": [
+        "https://www.cowansville.ca/storage/app/media/actualites/communique-lancement-site-internet-15juin2021.pdf",
+        "https://www.journalleguide.com/2021/06/22/le-site-web-de-la-ville-se-refait-une-beaute/"
+      ]
+    },
+    "contact": {
+      "nom": "Fanny Poisson",
+      "titre": "Directrice des communications et relations avec les citoyens, Ville de Cowansville",
+      "courriel": "fpoisson@ville.cowansville.qc.ca",
+      "statut_courriel": "déduit-à-vérifier",
+      "telephone": "450 263-0141, poste 246 (ligne générale de l'hôtel de ville ; à confirmer)",
+      "source": "Nom et titre corroborés par plusieurs sources indépendantes (fiches professionnelles ZoomInfo et RocketReach, cohérentes avec le rôle de « responsable des communications » associé à Fanny Poisson dans la couverture du lancement du site cowansville.ca en 2021). L'adresse courriel provient des mêmes agrégateurs tiers (ZoomInfo/RocketReach) et SUIT le format @ville.cowansville.qc.ca confirmé par ailleurs pour la Ville (ex. hoteldeville@ville.cowansville.qc.ca, rhumaines@ville.cowansville.qc.ca), mais n'a PAS été retrouvée telle quelle sur une page officielle de cowansville.ca (accès direct bloqué dans cet environnement). Consulté le 2026-09-16.",
+      "demarche_telephonique": "Le nom et le titre de la responsable des communications sont raisonnablement établis, mais le courriel n'est pas confirmé sur une source primaire officielle. Avant tout envoi, appeler l'hôtel de ville au 450 263-0141 (poste 246, Direction des communications et relations avec les citoyens) pour confirmer verbalement l'orthographe du nom et le courriel exact de Mme Poisson, ou à défaut, de la Direction générale (Mme Mélissa Mercure, directrice générale depuis juin 2026, source : rimq.qc.ca et Le Guide, consulté 2026-09-16). Suivre le script de recherche-contact-municipal/references/demarche-telephonique.md."
+    },
+    "angle_approche": "Cohérence et gouvernance de marque (profil A) : Cowansville opère avec deux symboles officiels non hiérarchisés (armoiries héraldiques traditionnelles au registre daté vs logo institutionnel plus récent), sans politique de marque documentée pour trancher leur usage par support. L'angle recommandé : un audit de gouvernance de marque et une clarification/unification de l'identité visuelle, à présenter dans la fenêtre d'opportunité créée par les célébrations du 150e anniversaire (2026) et l'arrivée d'une nouvelle direction générale (juin 2026) — deux moments propices à l'ouverture d'une conversation budgétaire sur l'image de marque.",
+    "sources": [
+      "https://www.cowansville.ca/vie-municipale/decouvrir/portrait-de-la-municipalite",
+      "https://www.sgq.qc.ca/client_file/upload/Heraldique/Armorial/Armorial_des_municipalites-2023_T1_V3-2.pdf",
+      "https://commons.wikimedia.org/wiki/File:Blason_ville_ca_Cowansville_(Qu%C3%A9bec).svg",
+      "https://www.mamh.gouv.qc.ca/documentsfinanciersweb/Profil-financier-2023-2024-46080.pdf",
+      "https://www.cowansville.ca/storage/app/media/actualites/communique-lancement-site-internet-15juin2021.pdf",
+      "https://www.journalleguide.com/2021/06/22/le-site-web-de-la-ville-se-refait-une-beaute/",
+      "https://rimq.qc.ca/article/municipal/categorie/nominations/67/1203737/nomination-de-mme-melissa-mercure-comme-nouvelle-directrice-generale.html",
+      "https://www.mrcbm.qc.ca/les-municipalites/cowansville"
+    ],
+    "statut": "À approuver",
+    "notes": "CIBLAGE (étape 1) : candidates écartées en MRC Brome-Missisquoi — Bromont (refonte complète de marque en 2019, dont le mandat de design a été réalisé par Lithium Marketing, soit l'agence à l'origine de cette prospection : conflit direct, cible à exclure) ; Farnham (nouveau logo officiel en vigueur depuis le 1er janvier 2026 pour le 150e — rebranding déjà réalisé) ; Dunham (nouvelle image de marque dévoilée en février 2022 + nouveau site web) ; Sutton (site web entièrement refondu en juillet 2025, réduisant fortement l'angle « site désuet »). Lac-Brome écartée par prudence : l'office de tourisme Lac-Brome a déjà été rebrandé en 2019 par Lithium Marketing (même agence), ce qui crée un chevauchement à clarifier avant d'approcher la municipalité elle-même. Cowansville retenue comme la candidate la plus large (population, budget plausible) sans rebranding récent documenté ; le visuel « 150e anniversaire » dévoilé en 2025-2026 est une image événementielle distincte du logo officiel en usage et n'a donc pas été auditée comme telle (conformément à la règle du skill audit-logo-municipal). \n\nLIMITE MÉTHODOLOGIQUE IMPORTANTE (étapes 2-3) : cet environnement d'exécution bloque, par politique réseau organisationnelle, toute connexion HTTP/HTTPS sortante directe (WebFetch a échoué avec EGRESS_BLOCKED sur cowansville.ca, fr.wikipedia.org et même example.com ; le script site_audit.py a échoué avec une erreur 403 CONNECT confirmée par le statut du proxy). Seul l'outil WebSearch (recherche web hébergée, hors du proxy local) est resté disponible. L'audit logo et l'audit site ci-dessus reposent donc sur des extraits et résumés obtenus par recherche web plutôt que sur une inspection visuelle et technique directe des pages/images. Les constats retenus s'appuient sur des sources indépendantes recoupées (armorial officiel, communiqués municipaux, presse locale), mais une VALIDATION VISUELLE DIRECTE (comparaison site/véhicules/panneaux/papeterie, vérification HTTPS/viewport/CMS via site_audit.py depuis un poste sans restriction réseau) est fortement recommandée avant toute démarche d'approche. Le bonus d'incohérence (+3, critère 8/logo tel quel sur le site) n'a PAS été réclamé faute de confirmation directe de quel symbole (armoiries ou logo) apparaît réellement en en-tête du site. \n\nCONTACT (étape 5) : nom et titre de Fanny Poisson (Directrice des communications et relations avec les citoyens) raisonnablement corroborés par plusieurs sources indépendantes ; le courriel exact n'est PAS confirmé sur une page officielle (statut « déduit-à-vérifier ») — une confirmation téléphonique est requise avant tout envoi, conformément à la règle dure interdisant d'inventer un courriel. RAPPEL : aucune communication n'a été rédigée ni transmise à la municipalité dans le cadre de cette prospection.",
+    "date_creation": "2026-09-16",
+    "date_maj": "2026-09-16"
+  }
+]
