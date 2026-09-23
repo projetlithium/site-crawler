@@ -1,0 +1,89 @@
+[
+  {
+    "municipalite": "Brigham",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 2387,
+      "annee": 2025,
+      "source": "Décret de population 1499-2025 (Conseil des ministres, 17 décembre 2025 ; Gazette officielle du Québec, 24 décembre 2025) — https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf (consulté 2026-09-23)"
+    },
+    "site_officiel": "https://brigham.ca/",
+    "score": 0,
+    "profil": "B",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": "N/A (contexte historique, ne compte pour aucun critère de la grille)",
+          "constat": "Le grand sceau de la municipalité a été créé le 2 janvier 1857 (cercle portant le nom de la municipalité, avec une vache au centre), puis modifié le 17 octobre 1870 (ajout de la mention « Corporation municipale »). Aucune source consultée ne documente une refonte de l'identité visuelle depuis lors, ni la conservation ou non de cette iconographie dans le logo actuel.",
+          "source": "https://brigham.ca/histoire-patrimoine/ (consulté via recherche web, 2026-09-23)"
+        }
+      ],
+      "sources": [
+        "https://brigham.ca/histoire-patrimoine/",
+        "https://brigham.ca/"
+      ],
+      "note_methodologique": "AUDIT NON COMPLÉTÉ. Dans cette session, l'accès direct au site (WebFetch et requêtes HTTP directes, dont le script site_audit.py) est bloqué par la politique réseau du bac à sable (proxy de sortie), y compris pour des domaines témoins neutres (ex. example.com) — ce n'est donc pas spécifique à brigham.ca. Aucune source secondaire (presse, Wikipédia, MRC) décrivant visuellement le logo actuel de Brigham n'a été trouvée malgré des recherches ciblées répétées (recherches d'images/fichiers, requêtes avec allowed_domains=brigham.ca, recherches d'articles de lancement de marque). Aucun des 7 critères n'a donc été coché : cocher sans constat visuel observable aurait constitué une invention, proscrite par les règles dures du dépôt. Une vérification manuelle (visite directe du site, ou appel à la municipalité) est requise avant de statuer sur le logo."
+    },
+    "audit_site": {
+      "url": "https://brigham.ca/",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "https": true,
+        "cms": "WordPress (indices : nombreuses URL en /wp-content/uploads/ pour les procès-verbaux et documents officiels)",
+        "contenu_recent": "Procès-verbaux et actualités trouvés jusqu'en septembre 2025 / janvier 2026 ; calendrier des collectes 2026 publié — site actif et mis à jour."
+      },
+      "constats": [
+        {
+          "critere": 3,
+          "constat": "NON coché — le site est servi en HTTPS (toutes les URL indexées sont en https://brigham.ca/…).",
+          "source": "Résultats de recherche web listant des pages https://brigham.ca/… (consulté 2026-09-23)"
+        },
+        {
+          "critere": 4,
+          "constat": "NON coché — indices cohérents avec une plateforme WordPress standard (chemins /wp-content/uploads/), pas de signature de CMS obsolète repérée.",
+          "source": "Résultats de recherche web (URLs /wp-content/uploads/…), consulté 2026-09-23"
+        },
+        {
+          "critere": 9,
+          "constat": "NON coché — contenu éditorial actif : procès-verbal du 13 janvier 2026, calendrier des collectes 2026, actualités récentes recensées.",
+          "source": "https://brigham.ca/documents/ ; https://brigham.ca/calendrier-des-collectes-2026/ (consultés via recherche web, 2026-09-23)"
+        }
+      ],
+      "sources": [
+        "https://brigham.ca/",
+        "https://brigham.ca/documents/",
+        "https://brigham.ca/calendrier-des-collectes-2026/"
+      ],
+      "note_methodologique": "AUDIT PARTIEL. Le script scripts/site_audit.py a été exécuté mais a échoué : la requête HTTP est rejetée par le proxy de sortie du bac à sable (« connect_rejected — organization policy »), un blocage réseau généralisé confirmé sur plusieurs domaines témoins (cowansville.ca, mrcbm.qc.ca, granby.ca, example.com), donc non spécifique à Brigham. Les critères 3, 4 et 9 ont pu être documentés par recoupement des résultats de recherche web (indices indirects, pas une capture directe de page) et NE sont PAS cochés (aucun signe de désuétude trouvé sur ces trois points). Les critères 1, 2, 5, 6, 7, 8 et 10 exigent un examen visuel/technique direct (responsive, mise en page, typographie, accessibilité, performance, cohérence avec le logo, favicon/Open Graph) qui n'a pas pu être réalisé dans cette session : ils restent À VÉRIFIER, aucun n'a été coché faute de constat observable."
+    },
+    "contact": {
+      "nom": "Pierre Lefebvre",
+      "titre": "Directeur général et secrétaire-trésorier",
+      "courriel": "dg@brigham.ca",
+      "statut_courriel": "déduit-à-vérifier",
+      "telephone": "450 263-5942",
+      "source": "https://brigham.ca/nous-joindre/ — adresse rapportée par les résultats de recherche web comme figurant sur cette page officielle, mais NON confirmée par consultation directe de la page dans cette session (accès direct bloqué). Nom et titre corroborés par plusieurs procès-verbaux publics (ex. https://brigham.ca/wp-content/uploads/PV-2025-09-09.pdf). Consulté 2026-09-23.",
+      "demarche_telephonique": "Si le courriel dg@brigham.ca ne peut être confirmé autrement avant approche, appeler la ligne principale de la municipalité au 450 263-5942 (heures d'ouverture standard, éviter vendredi après-midi) et demander confirmation du nom, du titre exact et du courriel du directeur général / secrétaire-trésorier, M. Pierre Lefebvre, ou de la personne responsable des communications le cas échéant. Script détaillé : voir recherche-contact-municipal/references/demarche-telephonique.md."
+    },
+    "angle_approche": "À déterminer après vérification visuelle du logo et du site (profil B retenu à titre provisoire — actif technique/identité graphique potentiellement daté ou jamais formalisé en version vectorielle/numérique moderne, hypothèse fondée sur l'absence totale de toute mention de refonte identitaire ou de fichier vectoriel repérable pour Brigham, contrairement à plusieurs municipalités voisines de même taille ou plus grandes ayant fait l'objet d'une refonte documentée — Farnham 2025, Cowansville 2025, Bromont 2019, Dunham 2022, Bedford ~2019, Sutton — site web 2025). À confirmer avant tout argumentaire.",
+    "sources": [
+      "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/lois_reglements/2025F/86980.pdf",
+      "https://www.mamh.gouv.qc.ca/repertoire-des-municipalites/fiche/municipalite/46090/",
+      "https://www.mrcbm.qc.ca/les-municipalites/brigham",
+      "https://fr.wikipedia.org/wiki/Brigham_(Qu%C3%A9bec)",
+      "https://brigham.ca/",
+      "https://brigham.ca/histoire-patrimoine/",
+      "https://brigham.ca/nous-joindre/",
+      "https://brigham.ca/documents/"
+    ],
+    "statut": "À approuver",
+    "notes": "FICHE INCOMPLÈTE PAR CONTRAINTE D'OUTILLAGE, PAS PAR ABSENCE DE POTENTIEL CONSTATÉE. Dans cette session automatisée, WebFetch et toute requête HTTP directe (curl, script site_audit.py) sont bloqués par la politique réseau du proxy de sortie du bac à sable pour l'ensemble des domaines testés, y compris des domaines neutres de contrôle (example.com) — confirmation que le blocage est général à la session, non spécifique à une municipalité. Seul l'outil de recherche web (résultats textuels synthétisés, sans accès visuel aux images) était disponible. Conséquence : le logo n'a pu faire l'objet d'AUCUN constat visuel sourcé (aucun des 7 critères de la grille logo n'est coché), et 7 des 10 critères de la grille site n'ont pas pu être évalués (seuls 3 ont été documentés comme NON applicables). Score = 0, sous le seuil de qualification (2-3 critères documentés). CE N'EST PAS UNE CONCLUSION QUE BRIGHAM N'EST PAS UN BON PROSPECT — c'est une conclusion que la vérification requise n'a pas pu être complétée dans cet environnement. Candidate retenue car : municipalité de la MRC prioritaire Brome-Missisquoi, aucune refonte de logo ni de site récente trouvée (contrairement à Farnham, Cowansville, Bromont, Dunham et Sutton, tous écartés pour ce motif au cours du ciblage), taille modeste typique des « logos les plus datés » selon la documentation interne (recherche-municipalites/references/mrc-monteregie.md). PROCHAINE ÉTAPE RECOMMANDÉE : examen visuel direct du site https://brigham.ca/ (logo, favicon, responsive, cohérence avec panneaux/documents) par un humain ou via un outil avec accès réseau non restreint, avant toute décision d'approche.",
+    "date_creation": "2026-09-23",
+    "date_maj": "2026-09-23"
+  }
+]
