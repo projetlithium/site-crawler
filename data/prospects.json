@@ -1,0 +1,61 @@
+[
+  {
+    "municipalite": "Ville de Farnham",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 10149,
+      "annee": 2021,
+      "source": "Recensement 2021 (Statistique Canada), via extrait de recherche Wikipédia https://en.wikipedia.org/wiki/Farnham,_Quebec (consulté 2026-12-21) — À VÉRIFIER au décret de population 2026 (décret 1499-2025)"
+    },
+    "site_officiel": "https://www.ville.farnham.qc.ca (À VÉRIFIER — hôte bloqué par la politique réseau de la session, non consulté)",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Logo actuel conçu en septembre 2013 : « F » blanc stylisé, division horizontale évoquant la rivière Yamaska, bleu pour l'eau. Aucun critère coché faute d'avoir pu voir l'image. À VÉRIFIER.",
+          "source": "Extrait de recherche citant https://www.fotw.info/flags/ca-qcfar.html (consulté 2026-12-21, page elle-même inaccessible)"
+        }
+      ],
+      "sources": [
+        "https://www.fotw.info/flags/ca-qcfar.html"
+      ]
+    },
+    "audit_site": {
+      "url": "https://www.ville.farnham.qc.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "erreur": "site_audit.py : hôte refusé par le proxy (HTTP 403, connect_rejected) le 2026-12-21"
+      },
+      "constats": [],
+      "sources": []
+    },
+    "contact": {
+      "nom": "À obtenir",
+      "titre": "Direction générale (présumé) ou responsable des communications",
+      "courriel": null,
+      "statut_courriel": "à obtenir",
+      "telephone": "À VÉRIFIER (ligne principale de l'hôtel de ville, sur le site officiel)",
+      "source": "Recherche web 2026-12-21 : nom du DG introuvable. Maire : Patrick Melchior (préfet sortant de la MRC), selon https://www.mrcbm.qc.ca/en/news/mme-sylvie-beauregard-elue-prefete-de-la-mrc-de-brome-missisquoi",
+      "demarche_telephonique": "Appeler l'hôtel de ville ; demander le nom et le courriel de la personne responsable des communications, ou à défaut de la direction générale (voir recherche-contact-municipal/references/demarche-telephonique.md). Aucun appel passé."
+    },
+    "angle_approche": "Indéterminé — profil C provisoire, à réévaluer une fois l'audit visuel fait",
+    "sources": [
+      "https://www.fotw.info/flags/ca-qcfar.html",
+      "https://en.wikipedia.org/wiki/Farnham,_Quebec",
+      "https://mrcbm.qc.ca/en/municipalities/farnham",
+      "https://www.quebec.ca/gouvernement/gestion-municipale/organisation-municipale/decret-population",
+      "https://www.quebec.ca/nouvelles/actualites/details/les-mrc-brome-missisquoi-et-de-la-haute-yamaska-desormais-en-estrie-33282"
+    ],
+    "statut": "À approuver",
+    "notes": "FICHE DE CADRAGE PROVISOIRE — AUDIT INCOMPLET (2026-12-21). Cible choisie automatiquement (exécution planifiée, aucune cible nommée) : prochaine municipalité prioritaire non traitée de Brome-Missisquoi. Le site officiel, Wikipédia, MAMH et FOTW sont bloqués par la politique réseau de la session : aucun critère logo/site ne peut être coché. Le score 0 ne signifie PAS que Farnham n'est pas un prospect. Le profil C est provisoire (le schéma exige un profil). Le logo date de 2013, donc probablement pas pré-2010 — à confirmer visuellement. À VÉRIFIER : un communiqué de Québec.ca annonce que les MRC Brome-Missisquoi et Haute-Yamaska relèvent désormais de l'Estrie (périmètre « Montérégie » du skill à revoir).",
+    "date_creation": "2026-12-21",
+    "date_maj": "2026-12-21"
+  }
+]
