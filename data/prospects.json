@@ -1,0 +1,70 @@
+[
+  {
+    "municipalite": "Canton de Shefford",
+    "mrc": "La Haute-Yamaska",
+    "population": {
+      "valeur": 7253,
+      "annee": 2021,
+      "source": "Recensement 2021, via extrait de recherche https://en.wikipedia.org/wiki/Shefford,_Quebec (2026-12-24) — À VÉRIFIER au décret de population 2026"
+    },
+    "site_officiel": "https://www.cantonshefford.qc.ca",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Logo adopté en 2001 (précédent : 1990) : double F en forme d'oiseaux, date 1792, rouge évoquant les maisons loyalistes, typographie inspirée de la fin du XVIIIe siècle. Aucune refonte postérieure trouvée. L'image n'a pas pu être vue : aucun critère coché. L'âge seul n'est pas un critère de la grille.",
+          "source": "https://cantonshefford.qc.ca/la-municipalite/la-municipalite-du-canton-de-shefford/ et https://grandquebec.com/armoiries-blasons/logo-shefford/ (extraits de recherche, 2026-12-24)"
+        }
+      ],
+      "sources": [
+        "https://cantonshefford.qc.ca/la-municipalite/la-municipalite-du-canton-de-shefford/",
+        "https://cantonshefford.qc.ca/la-municipalite/notre-logo/",
+        "https://grandquebec.com/armoiries-blasons/logo-shefford/"
+      ]
+    },
+    "audit_site": {
+      "url": "https://www.cantonshefford.qc.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "erreur": "site_audit.py : hôte refusé par la politique réseau de la session (HTTP 403 du proxy), 2026-12-24"
+      },
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Site alimenté en 2026 (procès-verbaux, bulletin de mars) et portail citoyen en ligne : le critère 9 (contenu abandonné) ne semble pas applicable. Apparence, mobile et accessibilité À VÉRIFIER.",
+          "source": "https://cantonshefford.qc.ca/ et https://citoyen.cantonshefford.qc.ca/ (extraits de recherche, 2026-12-24)"
+        }
+      ],
+      "sources": [
+        "https://cantonshefford.qc.ca/",
+        "https://citoyen.cantonshefford.qc.ca/"
+      ]
+    },
+    "contact": {
+      "nom": "Karine Blanchard",
+      "titre": "Directrice, Expérience citoyenne et communications (intitulé exact À VÉRIFIER)",
+      "courriel": "blanchard.karine@cantonshefford.qc.ca",
+      "statut_courriel": "confirmé",
+      "telephone": "450 539-2258 poste 227",
+      "source": "https://www.cantonshefford.qc.ca/nous-joindre (lu par extrait de recherche, page non ouverte, 2026-12-24)",
+      "demarche_telephonique": null
+    },
+    "angle_approche": "Provisoire (profil C) : positionnement et attractivité, logo de 2001, direction des communications récemment créée. À confirmer après l'audit visuel.",
+    "sources": [
+      "https://www.cantonshefford.qc.ca/nous-joindre",
+      "https://publisherpt.substack.com/p/waterloo-launches-family-and-seniors",
+      "https://en.wikipedia.org/wiki/Shefford,_Quebec"
+    ],
+    "statut": "À approuver",
+    "notes": "AUDIT INCOMPLET : sites municipaux, Wikipédia et MAMH bloqués par la politique réseau. Score 0 = non évalué, PAS un mauvais prospect ; seuil de qualification non établi ; profil C provisoire (champ obligatoire). Cible choisie automatiquement (exécution planifiée, aucune cible nommée). Contact secondaire : James L. Lacroix, directeur général et greffier-trésorier, poste 224, lacroix.james@cantonshefford.qc.ca (page Nous joindre ; en poste selon le procès-verbal du 2026-07-14). Entrée en fonction de Karine Blanchard un 25 mai (2026 présumé), selon une source secondaire (publisherpt.substack.com) : À VÉRIFIER. Cibles écartées : Waterloo (logo et site) et Roxton Pond (site) figurent parmi les réalisations de Lithium Marketing (https://lithiummarketing.com/realisation/ville-de-waterloo/ ; https://lithiummarketing.com/realisation/municipalite-de-roxtond-pond/) ; Dunham a dévoilé une nouvelle image de marque en 2022 (https://www.lavoixdelest.ca/2022/02/15/dunham-devoile-sa-nouvelle-image-de-marque-18d83b363f49b806d2d83e077ee909b4/). Sources secondaires : MRC désormais rattachée à l'Estrie.",
+    "date_creation": "2026-12-24",
+    "date_maj": "2026-12-24"
+  }
+]
