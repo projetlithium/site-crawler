@@ -1,0 +1,65 @@
+[
+  {
+    "municipalite": "Saint-Alphonse-de-Granby",
+    "mrc": "La Haute-Yamaska",
+    "population": {
+      "valeur": 3500,
+      "annee": 2025,
+      "source": "Ordre de grandeur (« environ 3 500 »), https://immersif.lescoops.ca/saint-alphonse-de-granby-2025/ (extrait de recherche, 2026-12-25) — À VÉRIFIER au décret de population 2026"
+    },
+    "site_officiel": "http://www.st-alphonse.qc.ca",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": null,
+          "constat": "NON ÉVALUÉ : aucune image ni description du logo n'a pu être consultée. Aucune annonce de nouveau logo trouvée par recherche web, ce qui ne prouve pas l'absence de refonte.",
+          "source": "Recherches web, 2026-12-25 — À VÉRIFIER"
+        }
+      ],
+      "sources": []
+    },
+    "audit_site": {
+      "url": "http://www.st-alphonse.qc.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "erreur": "Hôte refusé par la politique réseau de la session (HTTP 403 du proxy), 2026-12-25"
+      },
+      "constats": [
+        {
+          "critere": null,
+          "constat": "NON ÉVALUÉ. Piste à contrôler : une page du site encore indexée présente Réal Pitt comme directeur général, alors que des sources plus récentes nomment Annie Lessard (possible contenu périmé, critère 9). Page non datée et non ouverte : À VÉRIFIER.",
+          "source": "http://st-alphonse.qc.ca/profile/real-pitt/ (extrait de recherche, 2026-12-25)"
+        }
+      ],
+      "sources": [
+        "http://st-alphonse.qc.ca/profile/real-pitt/"
+      ]
+    },
+    "contact": {
+      "nom": "Annie Lessard",
+      "titre": "Directrice générale et greffière-trésorière",
+      "courriel": "infos@st-alphonse.qc.ca",
+      "statut_courriel": "générique",
+      "telephone": "450-375-4570",
+      "source": "https://www.211quebecregions.ca/record/GBY0207 et https://immersif.lescoops.ca/saint-alphonse-de-granby-2025/ (extraits de recherche, 2026-12-25). En poste en 2025 ; titulaire en 2026 À VÉRIFIER",
+      "demarche_telephonique": "Appeler l'hôtel de ville : confirmer la titulaire de la direction générale, obtenir son courriel direct et demander s'il existe une personne responsable des communications (script : recherche-contact-municipal/references/demarche-telephonique.md)."
+    },
+    "angle_approche": "Aucun angle retenu : à déterminer après l'audit visuel.",
+    "sources": [
+      "https://www.211quebecregions.ca/record/GBY0207",
+      "https://immersif.lescoops.ca/saint-alphonse-de-granby-2025/",
+      "https://en.wikipedia.org/wiki/Saint-Alphonse-de-Granby"
+    ],
+    "statut": "À approuver",
+    "notes": "AUDIT INCOMPLET : accès aux sites municipaux bloqué par la politique réseau. Score 0 = non évalué, PAS un mauvais prospect ; seuil de qualification non établi ; profil C provisoire (champ obligatoire). Cible choisie automatiquement (exécution planifiée, aucune cible nommée). Écartées : Roxton Pond et Waterloo (réalisations de Lithium Marketing selon la fiche Shefford du 2026-12-24) ; Granby (cliente de l'agence selon https://www.grenier.qc.ca/employeur/6787/lithium-marketing) ; Lac-Brome (nouveau site municipal lancé le 2024-12-19, https://m105.ca/nouvelle/la-ville-de-lac-brome-devoile-son-nouveau-site-web/). Lien client existant entre Lithium Marketing et Saint-Alphonse-de-Granby : aucun trouvé, à confirmer à l'interne.",
+    "date_creation": "2026-12-25",
+    "date_maj": "2026-12-25"
+  }
+]
