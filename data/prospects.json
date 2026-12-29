@@ -1,0 +1,79 @@
+[
+  {
+    "municipalite": "Frelighsburg",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 1123,
+      "annee": 2021,
+      "source": "Recensement 2021, via https://en.wikipedia.org/wiki/Frelighsburg (extrait de recherche, 2026-12-29) — À VÉRIFIER au décret de population 2026"
+    },
+    "site_officiel": "https://frelighsburg.ca",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Armoiries et drapeau concédés le 15 octobre 2006 : mont Pinacle, bidon de lait, trois pommes, grappe de raisin, moulin. Symboles propres au lieu : la description ne permet pas de cocher le critère 3. Image non vue.",
+          "source": "https://www.gg.ca/fr/heraldique/registre-public/projet/1072 (extrait de recherche, 2026-12-29)"
+        },
+        {
+          "critere": null,
+          "constat": "Un fichier de logo en noir (PNG, téléversé en novembre 2020) est hébergé sur le site : une version monochrome semble exister (critère 6 à examiner, non coché). Lien entre ce logo et les armoiries À VÉRIFIER.",
+          "source": "https://frelighsburg.ca/en/cropped-logo-frelighsburg-noir-cropped-png/ (extrait de recherche, 2026-12-29)"
+        },
+        {
+          "critere": null,
+          "constat": "Piste pour le critère 5, non coché : la signature promotionnelle « Le goût de Frelighsburg » (Vitalité Frelighsburg, appuyée par la municipalité et la MRC) coexiste ou a coexisté avec les armoiries. C'est une marque de promotion, pas le logo officiel ; usage actuel À VÉRIFIER.",
+          "source": "https://journalletour.com/le-gout-de-frelighsburg/ (extrait de recherche, 2026-12-29)"
+        }
+      ],
+      "sources": [
+        "https://www.gg.ca/fr/heraldique/registre-public/projet/1072",
+        "https://frelighsburg.ca/en/cropped-logo-frelighsburg-noir-cropped-png/",
+        "https://journalletour.com/le-gout-de-frelighsburg/"
+      ]
+    },
+    "audit_site": {
+      "url": "https://frelighsburg.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {
+        "erreur": "site_audit.py : hôte refusé par la politique réseau de la session (HTTP 403 du proxy), 2026-12-29"
+      },
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Règlements déposés sur le site de juin à octobre 2026 : aucun indice de contenu abandonné (critère 9). Apparence, mobile, accessibilité et performance NON ÉVALUÉS.",
+          "source": "https://frelighsburg.ca/wp-content/uploads/2026/10/PROJET-DE-REGLEMENT-192-09-2026-modification-permis-et-certificats-tarif-abattage.pdf (extrait de recherche, 2026-12-29)"
+        }
+      ],
+      "sources": [
+        "https://frelighsburg.ca"
+      ]
+    },
+    "contact": {
+      "nom": "Sergey Golikov",
+      "titre": "Directeur général, greffier-trésorier",
+      "courriel": "direction@frelighsburg.ca",
+      "statut_courriel": "générique",
+      "telephone": "450 298-5133",
+      "source": "Nom, titre et courriel de fonction : avis d'appel d'offres du 2026-11-21, https://www.lavoixdelest.ca/avis-publics/2026/11/21/avis-dappel-doffres-CXAZUXPTARCYVPOSPM4IBO5UJE/ ; téléphone : https://www.mrcbm.qc.ca/les-municipalites/frelighsburg (extraits de recherche, 2026-12-29)",
+      "demarche_telephonique": "Appeler le bureau municipal pour confirmer le courriel direct et l'existence d'une personne responsable des communications (script : recherche-contact-municipal/references/demarche-telephonique.md)."
+    },
+    "angle_approche": "Aucun angle retenu : à déterminer après l'audit visuel.",
+    "sources": [
+      "https://www.mrcbm.qc.ca/les-municipalites/frelighsburg",
+      "https://www.gg.ca/fr/heraldique/registre-public/projet/1072",
+      "https://en.wikipedia.org/wiki/Frelighsburg"
+    ],
+    "statut": "À approuver",
+    "notes": "AUDIT INCOMPLET : accès aux sites municipaux bloqué par la politique réseau. Score 0 = non évalué, PAS un mauvais prospect ; seuil de qualification non établi ; profil C provisoire (champ obligatoire). Faible priorité selon la grille de ciblage (moins de 1 500 habitants). Cible choisie automatiquement (exécution planifiée, aucune cible nommée). Écartées : Sainte-Cécile-de-Milton (site web réalisé par Lithium Marketing, https://lithiummarketing.com/realisation/municipalite-de-sainte-cecile-de-milton/) ; Bromont et Waterloo (réalisations de l'agence, https://lithiummarketing.com/realisation/) ; Sutton (site refait, https://sutton.ca/en/the-town-of-suttons-website-gets-a-new-look/). Lien client entre l'agence et Frelighsburg : aucun trouvé par recherche, à confirmer à l'interne.",
+    "date_creation": "2026-12-29",
+    "date_maj": "2026-12-29"
+  }
+]
