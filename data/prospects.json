@@ -1,0 +1,83 @@
+[
+  {
+    "municipalite": "Municipalité de Roxton Pond",
+    "mrc": "La Haute-Yamaska",
+    "population": {
+      "valeur": 4752,
+      "annee": 2026,
+      "source": "Estimation citée au procès-verbal du 13 janvier 2026, https://www.roxtonpond.ca/wp-content/uploads/2026/04/1-Seance-ordinaire-du-13-janvier-2026.pdf (extrait de recherche, 2026-12-31) ; chiffre du décret 1499-2025 À VÉRIFIER"
+    },
+    "site_officiel": "https://www.roxtonpond.ca",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "etat": "NON ÉVALUÉ : aucune image du logo n'a pu être consultée (À VÉRIFIER)",
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Description officielle : oie blanche superposée aux initiales RP, en vert. Description textuelle seulement ; aucun critère coché.",
+          "source": "https://www.roxtonpond.ca/municipalite/historique/ (extrait de recherche, 2026-12-31)"
+        },
+        {
+          "critere": null,
+          "constat": "Logo conçu par la designer graphique France Gagnon « il y a plusieurs années » ; année exacte À VÉRIFIER. La portée de la résolution de mars 2023 qui la mentionne (contexte apparent : affichage municipal) est À VÉRIFIER : possible mandat récent.",
+          "source": "https://www.roxtonpond.ca/wp-content/uploads/2023/03/Seance-ordinaire-du-7-mars-2023-1.pdf (extrait de recherche, 2026-12-31)"
+        }
+      ],
+      "sources": [
+        "https://www.roxtonpond.ca/municipalite/historique/",
+        "https://www.francegagnon1dg.com/identification-visuelle"
+      ]
+    },
+    "audit_site": {
+      "url": "https://www.roxtonpond.ca",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "etat": "NON ÉVALUÉ : site inaccessible depuis la session (À VÉRIFIER)",
+      "signaux_auto": {
+        "erreur": "site_audit.py : hôte refusé par la politique réseau de la session (HTTP 403 du proxy), 2026-12-31"
+      },
+      "constats": [
+        {
+          "critere": null,
+          "constat": "Refonte du site confiée à Lithium Marketing (l'agence) : résolution 21/02/20, forfait de 15 895 $ plus taxes. Livraison effective et maintien du site actuel À VÉRIFIER à l'interne.",
+          "source": "https://www.roxtonpond.ca/wp-content/uploads/2021/02/2_Se%CC%81ance_ordinaire_du_4_fe%CC%81vrier_2020.pdf (extrait de recherche, 2026-12-31)"
+        }
+      ],
+      "sources": [
+        "https://www.roxtonpond.ca"
+      ]
+    },
+    "contact": {
+      "nom": "Maude Croteau-Vaillancourt",
+      "titre": "Responsable des communications, des loisirs et des sports (titre exact À VÉRIFIER)",
+      "courriel": "communication@roxtonpond.ca",
+      "statut_courriel": "confirmé",
+      "telephone": "450 372-6875 poste 229",
+      "source": "https://www.roxtonpond.ca/nous-joindre/ (extrait de recherche, 2026-12-31)",
+      "demarche_telephonique": null,
+      "contact_secondaire": {
+        "nom": "Jean Bourret",
+        "titre": "Directeur général et greffier-trésorier",
+        "courriel": "direction@roxtonpond.ca",
+        "telephone": "450 372-6875 poste 226",
+        "source": "https://www.roxtonpond.ca/nous-joindre/ (extrait de recherche, 2026-12-31)"
+      }
+    },
+    "angle_approche": "Relance de client existant ou ancien, à valider à l'interne, plutôt que prospection à froid. Angle de désuétude non établi.",
+    "sources": [
+      "https://www.roxtonpond.ca/nous-joindre/",
+      "https://www.roxtonpond.ca/municipalite/historique/",
+      "https://www.roxtonpond.ca/wp-content/uploads/2021/02/2_Se%CC%81ance_ordinaire_du_4_fe%CC%81vrier_2020.pdf",
+      "https://www.roxtonpond.ca/wp-content/uploads/2026/04/1-Seance-ordinaire-du-13-janvier-2026.pdf"
+    ],
+    "statut": "À approuver",
+    "notes": "AUDIT INCOMPLET : accès aux sites municipaux bloqué par la politique réseau. Score 0 = non évalué, PAS un verdict ; seuil de qualification non établi ; profil C provisoire (champ obligatoire). Les sources ont été lues par extraits de recherche, non ouvertes directement. Cible choisie automatiquement (exécution planifiée, aucune cible nommée). Lien d'affaires avec l'agence découvert pendant la recherche.",
+    "date_creation": "2026-12-31",
+    "date_maj": "2026-12-31"
+  }
+]
