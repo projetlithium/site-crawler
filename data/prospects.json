@@ -1,0 +1,57 @@
+[
+  {
+    "municipalite": "Municipalité de Sainte-Sabine (Brome-Missisquoi)",
+    "mrc": "Brome-Missisquoi",
+    "population": {
+      "valeur": 1126,
+      "annee": "À VÉRIFIER (année non précisée dans l'extrait)",
+      "source": "https://www.mrcbm.qc.ca/les-municipalites/sainte-sabine (extrait de recherche, 2027-01-01)"
+    },
+    "site_officiel": "https://municipalites-du-quebec.com/sainte-sabine/index.php",
+    "score": 0,
+    "profil": "C",
+    "audit_logo": {
+      "criteres_coches": [],
+      "score_logo": 0,
+      "vectoriel_trouve": null,
+      "constats": [],
+      "sources": [],
+      "etat": "NON RÉALISÉ : logo impossible à visionner (accès réseau bloqué)"
+    },
+    "audit_site": {
+      "url": "https://municipalites-du-quebec.com/sainte-sabine/index.php",
+      "criteres_coches": [],
+      "score_site": 0,
+      "bonus_incoherence": false,
+      "signaux_auto": {},
+      "constats": [],
+      "etat": "NON RÉALISÉ : site inaccessible (accès réseau bloqué)",
+      "indices_a_verifier": [
+        "Critère 4 : le site intitulé « SITE OFFICIEL » est hébergé sous un domaine partagé (municipalites-du-quebec.com), avec des pages en .php. Ce n'est pas une preuve de désuétude. Source : https://municipalites-du-quebec.com/sainte-sabine/contacter.php (extrait de recherche, 2027-01-01)",
+        "Critère 9 : ne semble PAS rempli; avis publics publiés jusqu'en septembre 2026. Source : https://municipalites-du-quebec.com/sainte-sabine/docs/avis-public/2026-09-09%20Changement%20date%20s%C3%A9ance%20octobre%202026.pdf (extrait de recherche, 2027-01-01)"
+      ],
+      "sources": [
+        "https://municipalites-du-quebec.com/sainte-sabine/index.php"
+      ]
+    },
+    "contact": {
+      "nom": "Chantal St-Germain",
+      "titre": "Directrice générale et greffière-trésorière",
+      "courriel": "direction@stesabine.ca",
+      "statut_courriel": "confirmé",
+      "telephone": "450 293-7686 poste 222",
+      "source": "Courriel : offre d'emploi municipale du 2026-07-28, https://municipalites-du-quebec.com/sainte-sabine/docs/avis-public/2026-07-28%20Offre%20d'emploi%20Directr(trice)%20g%C3%A9n%C3%A9ral(e)%20et%20greffier(%C3%A8re)%C2%B8-tr%C3%A9sorier(%C3%A8re)%20adjoint(e).pdf ; téléphone : https://municipalites-du-quebec.com/sainte-sabine/contacter.php (extraits de recherche, 2027-01-01)",
+      "demarche_telephonique": null
+    },
+    "angle_approche": "À DÉTERMINER après l'audit visuel",
+    "sources": [
+      "https://www.mrcbm.qc.ca/les-municipalites/sainte-sabine",
+      "https://municipalites-du-quebec.com/sainte-sabine/contacter.php",
+      "https://sutton.ca/lancement-du-nouveau-site-internet-de-la-mrc-brome-missisquoi/"
+    ],
+    "statut": "À approuver",
+    "notes": "AUDIT INCOMPLET : accès aux sites municipaux bloqué par la politique réseau. Score 0 = non évalué, PAS un verdict; seuil de qualification non établi; profil C provisoire (champ obligatoire). Sources lues par extraits de recherche, non ouvertes directement. Cible choisie automatiquement (exécution planifiée, aucune cible nommée). Faible priorité : moins de 1 500 habitants. Mairesse : Vicky Poulin (procès-verbal du 2026-01-12). Un poste de direction générale adjointe était affiché en juillet 2026 : titulaire de la direction à reconfirmer avant toute approche. À VÉRIFIER : la marque territoriale de la MRC aurait été déclinée en 21 logos, un par municipalité (résumé de recherche; page source exacte non confirmée); si Sainte-Sabine l'utilise, le besoin de refonte pourrait être faible. Ne pas confondre avec Sainte-Sabine (Les Etchemins), qui a déjà refait son image. Lien client avec l'agence : aucun trouvé, à confirmer à l'interne.",
+    "date_creation": "2027-01-01",
+    "date_maj": "2027-01-01"
+  }
+]
